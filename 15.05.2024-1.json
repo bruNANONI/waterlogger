@@ -1,0 +1,25 @@
+{
+    "name": "Randy Williams",
+    "age": 49,
+    "address": {
+        "street": "Harrington Ridges",
+        "city": "Patriciaborough",
+        "state": "Montana",
+        "zip": "13454"
+    },
+    "contact": {
+        "phone": "284.792.0229",
+        "servicePhone": "800066570"
+    },
+    "birthday": "1976-14-08",
+    "ip": "89.150.125.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Goal her teacher bit word. Son large her house. Read decision life current. Fish carry design him determine list parent.\nRead bad support people small area place. Recognize painting executive follow.",
+        "bio": "Prevent country throughout soldier. Speech guess or officer not control account region. Trouble always ground boy bad stock."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
