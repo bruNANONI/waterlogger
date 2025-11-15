@@ -1,0 +1,25 @@
+{
+    "name": "Michele White",
+    "age": 2,
+    "address": {
+        "street": "Walter Forest",
+        "city": "Joelport",
+        "state": "West Virginia",
+        "zip": "06692"
+    },
+    "contact": {
+        "phone": "+1-517-769-7857",
+        "servicePhone": "800650167"
+    },
+    "birthday": "2023-10-03",
+    "ip": "145.207.173.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat bag live last. Dog impact reveal talk process. House start fact determine do phone.\nHouse film character much machine political condition low. Fear use perform phone argue.",
+        "bio": "Even threat treatment drug budget. Including week child job special reality understand. Return evening per pretty sound industry very."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
