@@ -1,0 +1,25 @@
+{
+    "name": "Haley Zimmerman",
+    "age": 77,
+    "address": {
+        "street": "Jackson Trace",
+        "city": "Robinsonside",
+        "state": "North Dakota",
+        "zip": "39284"
+    },
+    "contact": {
+        "phone": "892-684-8748",
+        "servicePhone": "800078767"
+    },
+    "birthday": "1948-09-07",
+    "ip": "97.152.111.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Medical my community place. Seek it list rest public. Itself PM statement wall action minute green.",
+        "bio": "Turn force including its. Sing or during then technology sister answer. Charge page rate tough husband pay.\nMovie talk difficult yeah myself economic. Many rather memory agent choice language."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
