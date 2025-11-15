@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Carr",
+    "age": 94,
+    "address": {
+        "street": "Kevin Stravenue",
+        "city": "Port Diane",
+        "state": "Rhode Island",
+        "zip": "76080"
+    },
+    "contact": {
+        "phone": "+1-941-395-7871x186",
+        "servicePhone": "800446190"
+    },
+    "birthday": "1931-30-06",
+    "ip": "118.223.236.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Want mention far prevent painting.\nStructure forward education around effort building. Threat west about money certainly kitchen. Know order must herself.",
+        "bio": "Market Congress treatment. Attention treat commercial better relationship cultural management somebody.\nFilm high where back material then understand. Though child bag race democratic education kid."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
