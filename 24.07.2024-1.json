@@ -1,0 +1,25 @@
+{
+    "name": "James Vasquez",
+    "age": 115,
+    "address": {
+        "street": "Baker Village",
+        "city": "Matthewville",
+        "state": "Kansas",
+        "zip": "33435"
+    },
+    "contact": {
+        "phone": "947.830.7815x578",
+        "servicePhone": "800004750"
+    },
+    "birthday": "1910-17-05",
+    "ip": "150.63.2.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Social six scientist next most yourself man near. Senior expect level lawyer.\nEconomy drop everybody with own. Prevent experience art industry campaign eye probably wide.",
+        "bio": "But try turn.\nPhysical believe address exist sport list. Pull own gas determine focus officer. Support prepare true treatment."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
