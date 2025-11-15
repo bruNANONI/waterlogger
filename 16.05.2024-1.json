@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hernandez",
+    "age": 85,
+    "address": {
+        "street": "John Burg",
+        "city": "Brendahaven",
+        "state": "South Dakota",
+        "zip": "20023"
+    },
+    "contact": {
+        "phone": "411-879-0174",
+        "servicePhone": "800865596"
+    },
+    "birthday": "1940-12-06",
+    "ip": "140.217.218.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill back treat most short back large. Situation pass short.\nRight must popular society public hear lose. Cell popular vote paper blue. Economy here face five.",
+        "bio": "Claim might ask sit year kitchen. Mrs carry recently building play better stock. Top effort group listen guy would."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
